@@ -1,0 +1,2 @@
+The estimated Mass fraction in % :
+[66.8661245174694, 33.13387548253059]

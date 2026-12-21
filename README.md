@@ -1,5 +1,8 @@
 <h1 align="center">PyWPEM</h1>
 
+> [!IMPORTANT]
+> We will no longer update the `src/` directory in this repository. Download the latest PyXplore source code from [GitHub Releases](https://github.com/Bin-Cao/PyWPEM/releases) or [PyPI](https://pypi.org/project/PyXplore/#files).
+
 > [!TIP]
 > **Explore the PyWPEM product homepage:** [https://bin-cao.github.io/PyWPEM/](https://bin-cao.github.io/PyWPEM/)
 

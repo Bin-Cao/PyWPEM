@@ -1,0 +1,31 @@
+{
+  "accepted": false,
+  "relative_limit": 0.02,
+  "max_relative_change": 0.0,
+  "limit_reached": false,
+  "reflection_groups": 113,
+  "excluded_cross_phase_hkls": 0,
+  "changes": [],
+  "space_group": 1,
+  "independent_coordinates": 1810,
+  "expanded_sites": 631,
+  "composition": {
+    "Li": 64.0,
+    "Mn": 38.0,
+    "Co": 28.0,
+    "Ni": 123.0,
+    "O": 378.0
+  },
+  "reason": "kept input sites: too few independent reflection groups for the free coordinates",
+  "phase": 0,
+  "input_cif": "/Users/jacob/Documents/GitHub/PyWPEM/CASES/NCM/bare622/622.cif",
+  "cell": [
+    22.34283,
+    22.34283,
+    14.3694,
+    90.0,
+    90.0,
+    120.0
+  ],
+  "output_cif": "/Users/jacob/Documents/GitHub/PyWPEM/CASES/NCM/bare622/WPEMFittingResults/622_refined.cif"
+}
