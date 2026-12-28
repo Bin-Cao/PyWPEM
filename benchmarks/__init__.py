@@ -1,0 +1,41 @@
+"""Reproducible IUCr diagnostics and benchmark suite for PyWPEM / PyXplore."""
+
+from .wpem_diagnostics import (
+    CU_KA1_ANGSTROM,
+    CU_KA2_ANGSTROM,
+    BraggConsistencyReport,
+    CaseAuditReport,
+    PeakAdmissibilityReport,
+    ProfileDiagnostics,
+    audit_all_cases,
+    audit_case_dir,
+    bragg_consistency_report,
+    bragg_two_theta,
+    cell_volume,
+    d_spacing_general,
+    durbin_watson,
+    fwhm_pseudo_voigt,
+    parse_crystal_system_header,
+    peak_admissibility_report,
+    profile_diagnostics,
+)
+
+__all__ = [
+    "CU_KA1_ANGSTROM",
+    "CU_KA2_ANGSTROM",
+    "BraggConsistencyReport",
+    "CaseAuditReport",
+    "PeakAdmissibilityReport",
+    "ProfileDiagnostics",
+    "audit_all_cases",
+    "audit_case_dir",
+    "bragg_consistency_report",
+    "bragg_two_theta",
+    "cell_volume",
+    "d_spacing_general",
+    "durbin_watson",
+    "fwhm_pseudo_voigt",
+    "parse_crystal_system_header",
+    "peak_admissibility_report",
+    "profile_diagnostics",
+]
